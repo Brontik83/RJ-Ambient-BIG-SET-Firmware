@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.3.3",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.3_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.3/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.3_SIGNED.bin",
-  "sha256": "bdf382d38bf72d89dfabd0726469f96f6c22e217710e67548e9fc23e51766bb9",
+  "version": "1.3.4",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.4_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.4/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.4_SIGNED.bin",
+  "sha256": "4e37d368e1a472cd931d919b673ed0153c819cd261eadb7ae176c33a1754866b",
   "key_id": "9A955362A5D1272C",
-  "notes": "Spravne ceske sklonovani poctu polozek ve vsech programech: 1 polozka, 2-4 polozky, 0 a 5-10 polozek. Overeny pocty 0-10 a preklady EN/DE. Obsahuje opravy aktualizace z 1.3.2. Fyzicky test zbyva."
+  "notes": "Obnova Wi-Fi po softwarovem restartu: cisty start AP s opakovanim, prubezna kontrola a obnova radia/serveru, ukonceni Wi-Fi pred restartem. Nastaveni zustavaji zachovana. Fyzicky test zbyva."
 }
