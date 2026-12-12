@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.3.2",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.2_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.2/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.2_SIGNED.bin",
-  "sha256": "85c74a123d05c2a5bcb77dec8f17e4ef84ce57583cba1650442d1bf53e991150",
+  "version": "1.3.3",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.3_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.3/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.3_SIGNED.bin",
+  "sha256": "bdf382d38bf72d89dfabd0726469f96f6c22e217710e67548e9fc23e51766bb9",
   "key_id": "9A955362A5D1272C",
-  "notes": "Oprava kontroly a stahovani pres LTE bez spojeni s modulem; navrat na Wi-Fi pro upload, ulozeny balik pri vypadku, dynamicke verze menu. Kompilace a simulovane testy prosly; fyzicky test zbyva."
+  "notes": "Spravne ceske sklonovani poctu polozek ve vsech programech: 1 polozka, 2-4 polozky, 0 a 5-10 polozek. Overeny pocty 0-10 a preklady EN/DE. Obsahuje opravy aktualizace z 1.3.2. Fyzicky test zbyva."
 }
