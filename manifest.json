@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.2.9",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.2.9_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.2.9/RJ_AMBIENT_IVECO_28LED_HW1_V1.2.9_SIGNED.bin",
-  "sha256": "28821086251763c7f93c335d6aa5931b4d2cbb97f3011bf6b225b2ec9dd7c14e",
+  "version": "1.3.2",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.2_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.2/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.2_SIGNED.bin",
+  "sha256": "85c74a123d05c2a5bcb77dec8f17e4ef84ce57583cba1650442d1bf53e991150",
   "key_id": "9A955362A5D1272C",
-  "notes": "Sjednocené barvy, intenzita a vypnutí zón; přehled se stavem, čistší rozhraní a odstraněný náhled IVECO. Ověřeno sestavení a podpis, fyzický test zbývá."
+  "notes": "Oprava kontroly a stahovani pres LTE bez spojeni s modulem; navrat na Wi-Fi pro upload, ulozeny balik pri vypadku, dynamicke verze menu. Kompilace a simulovane testy prosly; fyzicky test zbyva."
 }
