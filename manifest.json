@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.3.4",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.4_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.4/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.4_SIGNED.bin",
-  "sha256": "4e37d368e1a472cd931d919b673ed0153c819cd261eadb7ae176c33a1754866b",
+  "version": "1.3.5",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.5_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.5/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.5_SIGNED.bin",
+  "sha256": "a25a026af241c8493c022ae90e7c79a9892bd42a600a1d6d261cd88fc62f7bdd",
   "key_id": "9A955362A5D1272C",
-  "notes": "Obnova Wi-Fi po softwarovem restartu: cisty start AP s opakovanim, prubezna kontrola a obnova radia/serveru, ukonceni Wi-Fi pred restartem. Nastaveni zustavaji zachovana. Fyzicky test zbyva."
+  "notes": "Raci – stav spárování, společné ovládání a přímá volba barev."
 }
