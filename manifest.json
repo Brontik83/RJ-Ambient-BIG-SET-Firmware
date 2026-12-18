@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.3.7",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.7_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.7/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.7_SIGNED.bin",
-  "sha256": "3216fcdd073acff4701de4de48821c00fd0f5f2ffe324272c82f71642eca3a54",
+  "version": "1.3.8",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.8_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.8/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.8_SIGNED.bin",
+  "sha256": "06bc14820ee47b84ccac920d3e5ae1ae1d66db9ce796fdad0b8465c6306575ae",
   "key_id": "9A955362A5D1272C",
-  "notes": "Vestavěný návod pro párování, tlačítka a kontrolku raka."
+  "notes": "Bezdrátová aktualizace RAK přes hlavní IVECO."
 }
