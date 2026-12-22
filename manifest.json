@@ -1,9 +1,9 @@
 {
   "profile": "RJ_AMBIENT_IVECO_28LED_HW1",
-  "version": "1.3.10",
-  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.10_SIGNED.bin",
-  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.10/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.10_SIGNED.bin",
-  "sha256": "eb9837521169f46ce8c4e59ed06ce562bdf53f73859291c49c1e551825994474",
+  "version": "1.3.11",
+  "filename": "RJ_AMBIENT_IVECO_28LED_HW1_V1.3.11_SIGNED.bin",
+  "url": "https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.11/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.11_SIGNED.bin",
+  "sha256": "e83a5238e2283c90299d33d291cf1d3dc6c9d6dfc94f432cfd921445b6dc8c11",
   "key_id": "9A955362A5D1272C",
-  "notes": "Dva profily řidičů, tyrkysová signalizace miskou po startu a po přepnutí."
+  "notes": "Přejmenování řidičů tužkou přímo na přehledu bez přepnutí světel."
 }
