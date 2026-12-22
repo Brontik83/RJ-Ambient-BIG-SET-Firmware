@@ -1,10 +1,12 @@
 # RJ Ambient BIG SET – firmware
 
-Aktuální vydání: **V1.3.10 PRO**.
+Aktuální vydání: **V1.3.11 PRO**.
 
-- [Stáhnout ZIP](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.10/RJ_IVECO_BIG_SET_1.3.10_PRO.zip)
-- [Podepsaný BIN pro ruční aktualizaci](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.10/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.10_SIGNED.bin)
-- [Popis vydání](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/tag/v1.3.10)
+- [Stáhnout ZIP](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.11/RJ_IVECO_BIG_SET_1.3.11_PRO.zip)
+- [Podepsaný BIN pro ruční aktualizaci](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.11/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.11_SIGNED.bin)
+- [Popis vydání](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/tag/v1.3.11)
+
+Jméno upravíte tužkou vedle řidiče na přehledu. Přejmenování zachová aktivní profil i uložené efekty. Prázdné pole obnoví označení Řidič 1 nebo Řidič 2. Automatické ukládání zůstává v Nastavení.
 
 Každý ze dvou řidičů si může uložit vlastní nastavení světel. Profil přepnete dvojím krátkým stiskem hlavního tlačítka. Po startu a po přepnutí miska tyrkysově blikne jednou pro řidiče 1 a dvakrát pro řidiče 2.
 
