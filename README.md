@@ -1,10 +1,12 @@
 # RJ Ambient BIG SET – firmware
 
-Aktuální vydání: **V1.3.11 PRO**.
+Aktuální vydání: **V1.3.12 PRO**.
 
-- [Stáhnout ZIP](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.11/RJ_IVECO_BIG_SET_1.3.11_PRO.zip)
-- [Podepsaný BIN pro ruční aktualizaci](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.11/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.11_SIGNED.bin)
-- [Popis vydání](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/tag/v1.3.11)
+- [Stáhnout ZIP](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.12/RJ_IVECO_BIG_SET_1.3.12_PRO.zip)
+- [Podepsaný BIN pro ruční aktualizaci](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/download/v1.3.12/RJ_AMBIENT_IVECO_28LED_HW1_V1.3.12_SIGNED.bin)
+- [Popis vydání](https://github.com/Brontik83/RJ-Ambient-BIG-SET-Firmware/releases/tag/v1.3.12)
+
+V části **Raci → Pozdrav** zvolte střídavý nebo společný pozdrav a 1 až 5 kol. Výchozí jsou dvě střídavá kola (levý → pravý → levý → pravý). Jeden připojený a zapnutý rak zdraví bez čekání. Volbu uložíte na přehledu tlačítkem **Uložit můj profil**. Aktualizujte pouze hlavní modul IVECO BIG SET.
 
 Jméno upravíte tužkou vedle řidiče na přehledu. Přejmenování zachová aktivní profil i uložené efekty. Prázdné pole obnoví označení Řidič 1 nebo Řidič 2. Automatické ukládání zůstává v Nastavení.
 
